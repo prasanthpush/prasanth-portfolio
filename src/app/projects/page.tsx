@@ -1,0 +1,69 @@
+import { ArrowUpRight } from "lucide-react";
+import type { Metadata } from "next";
+import { ProjectArchive } from "@/components/sections/projects";
+import { PageHeader } from "@/components/ui/page-header";
+import { Reveal, StaggerGroup, StaggerItem } from "@/components/ui/reveal";
+import { Section, SectionHeading } from "@/components/ui/section";
+import { additionalWork, projects } from "@/data/projects";
+import { prettyUrl } from "@/lib/utils";
+
+export const metadata: Metadata = {
+  title: "Projects",
+  description:
+    "eCommerce platforms, custom WooCommerce stores, Laravel applications and React/Next.js builds by Prasanth B.",
+};
+
+export default function ProjectsPage() {
+  const liveCount = projects.filter((p) => p.status === "Live").length + additionalWork.length;
+
+  return (
+    <>
+      <PageHeader
+        eyebrow="Projects"
+        title="Things I've built and"
+        accent="still maintain"
+        description={`${projects.length} detailed builds below, plus ${additionalWork.length} more sites I've developed, fixed or maintained — ${liveCount} of them live right now.`}
+      />
+
+      <Section className="pt-12 md:pt-16">
+        <ProjectArchive />
+      </Section>
+
+      <Section tone="soft">
+        <SectionHeading
+          eyebrow="Also shipped"
+          title="Smaller builds, fixes and"
+          accent="ongoing maintenance"
+          description="Sites I developed, rebuilt or keep running — the unglamorous work that keeps businesses online."
+        />
+        <StaggerGroup className="mt-10 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
+          {additionalWork.map((item) => (
+            <StaggerItem key={item.url} className="bg-surface">
+              <a
+                href={item.url}
+                target="_blank"
+                rel="noreferrer noopener"
+                className="group flex items-center justify-between gap-3 px-5 py-4 transition-colors hover:bg-surface-2"
+              >
+                <span>
+                  <span className="block text-sm font-medium">{item.name}</span>
+                  <span className="mt-0.5 block font-mono text-[0.68rem] text-muted">
+                    {prettyUrl(item.url)}
+                  </span>
+                </span>
+                <ArrowUpRight className="size-4 shrink-0 text-muted transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent-text" />
+              </a>
+            </StaggerItem>
+          ))}
+        </StaggerGroup>
+
+        <Reveal className="mt-8">
+          <p className="text-sm text-muted">
+            Client sites change hands over time — if a link looks different from what&apos;s
+            described, it has likely been redesigned by another team since.
+          </p>
+        </Reveal>
+      </Section>
+    </>
+  );
+}
