@@ -59,7 +59,7 @@ export function AboutIntro() {
           </div>
           <div className="absolute -right-4 -bottom-5 rounded-2xl border border-line bg-surface px-5 py-3 shadow-card">
             <p className="font-mono text-[0.68rem] tracking-[0.18em] text-muted uppercase">
-              Since 2019
+              Since 2020
             </p>
             <p className="mt-0.5 text-sm font-medium">Designing & shipping the web</p>
           </div>
@@ -71,9 +71,9 @@ export function AboutIntro() {
           <div className="space-y-4 text-base leading-relaxed text-muted md:text-lg">
             <p>
               I&apos;m <span className="font-medium text-ink">Prasanth</span>, a full-stack web
-              developer based in Tamil Nadu. I started out converting PSDs into responsive layouts
-              in 2019, and spent the six years since going deeper on both ends of the stack —
-              Laravel and PHP behind the scenes, React, Next.js and TypeScript in front.
+              developer based in Tamil Nadu. I started out converting PSDs into responsive layouts,
+              and have spent the five years since going deeper on both ends of the stack — Laravel
+              and PHP behind the scenes, React, Next.js and TypeScript in front.
             </p>
             <p>
               Most of my work has been client-facing product work: eCommerce platforms with real

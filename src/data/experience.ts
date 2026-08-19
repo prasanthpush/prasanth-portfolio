@@ -14,7 +14,7 @@ export const experience: Role[] = [
   {
     company: "Triumph Solutions Pvt. Ltd.",
     location: "Chennai, India",
-    title: "Web Designer & Developer",
+    title: "Web Developer",
     start: "Jan 2021",
     end: "Present",
     current: true,
@@ -46,21 +46,6 @@ export const experience: Role[] = [
       "Handled maintenance, testing and cross-browser troubleshooting for a portfolio of live sites.",
     ],
     stack: ["PHP", "WordPress", "JavaScript", "jQuery", "Bootstrap", "HTML5", "CSS3"],
-  },
-  {
-    company: "Zewia Software Solutions Pvt. Ltd.",
-    location: "Trivandrum, India",
-    title: "Web Developer",
-    start: "Jun 2019",
-    end: "Feb 2020",
-    summary:
-      "First professional role — front-end fundamentals, layout implementation and production debugging.",
-    highlights: [
-      "Developed responsive websites with PHP, HTML5, CSS3, JavaScript, jQuery and Bootstrap.",
-      "Implemented website layouts directly from design references.",
-      "Performed debugging, maintenance and browser-compatibility testing.",
-    ],
-    stack: ["PHP", "HTML5", "CSS3", "JavaScript", "jQuery", "Bootstrap"],
   },
 ];
 

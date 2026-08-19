@@ -10,7 +10,7 @@ import { Download } from "lucide-react";
 export const metadata: Metadata = {
   title: "Experience",
   description:
-    "Professional experience of Prasanth B — Triumph Solutions, Trixmedia Technologies and Zewia Software Solutions, 2019 to present.",
+    "Professional experience of Prasanth B — Triumph Solutions and Trixmedia Technologies, 2020 to present.",
 };
 
 export default function ExperiencePage() {
@@ -18,9 +18,9 @@ export default function ExperiencePage() {
     <>
       <PageHeader
         eyebrow="Experience"
-        title="Six years, three companies,"
+        title="Five years, two companies,"
         accent="one craft"
-        description="From implementing layouts in 2019 to owning full-stack client products today — here's the whole path."
+        description="From implementing layouts from design files to owning full-stack client products today — here's the whole path."
       >
         <a
           href={site.resumePath}

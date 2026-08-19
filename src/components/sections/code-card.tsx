@@ -53,7 +53,7 @@ export function CodeCard() {
             <P>role</P>: <S>&quot;Full-Stack Web Developer&quot;</S>,
           </Line>
           <Line n={3} indent>
-            <P>experience</P>: <N>6</N>, <C>{"// years"}</C>
+            <P>experience</P>: <N>5</N>, <C>{"// years"}</C>
           </Line>
           <Line n={4} indent>
             <P>stack</P>: [<S>&quot;React&quot;</S>, <S>&quot;Next.js&quot;</S>, <S>&quot;Laravel&quot;</S>],

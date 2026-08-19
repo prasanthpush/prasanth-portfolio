@@ -8,7 +8,7 @@ import { Section, SectionHeading } from "@/components/ui/section";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Prasanth B — full-stack web developer with 6+ years across Laravel, React, Next.js, WordPress and WooCommerce, based in Tirunelveli, India.",
+    "Prasanth B — full-stack web developer with 5+ years across Laravel, React, Next.js, WordPress and WooCommerce, based in Tirunelveli, India.",
 };
 
 export default function AboutPage() {

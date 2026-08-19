@@ -42,7 +42,7 @@ export default function SkillsPage() {
         eyebrow="Skills"
         title="The tools I reach for, and"
         accent="how well I know them"
-        description="Six years of production work across two very different worlds: modern JavaScript applications and battle-tested PHP platforms."
+        description="Five years of production work across two very different worlds: modern JavaScript applications and battle-tested PHP platforms."
       />
 
       <Section className="pt-14 md:pt-20">

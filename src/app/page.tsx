@@ -18,7 +18,7 @@ export default function HomePage() {
       <Section id="about" tone="soft">
         <SectionHeading
           eyebrow="About"
-          title="Six years of turning designs into"
+          title="Five years of turning designs into"
           accent="working software"
           description="I work across the whole stack — the interface people touch and the systems behind it — with a bias toward code that stays readable long after launch."
         />
@@ -63,7 +63,7 @@ export default function HomePage() {
           eyebrow="Experience"
           title="Where I've been"
           accent="building"
-          description="Three product companies, one consistent thread: shipping client work end to end and keeping it healthy afterwards."
+          description="Two product companies, one consistent thread: shipping client work end to end and keeping it healthy afterwards."
         />
         <ExperienceTimeline compact />
         <div className="mt-10">

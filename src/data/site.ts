@@ -9,7 +9,7 @@ export const site = {
   phone: "+91 82489 93226",
   phoneHref: "+918248993226",
   availability: "Open to full-time & freelance work",
-  yearsOfExperience: 6,
+  yearsOfExperience: 5,
   url: "https://prasanth-portfolio.vercel.app",
   resumePath: "/Prasanth-B-Resume.pdf",
   /* Drop a square photo at /public/profile.jpg and set this to "/profile.jpg". */
@@ -23,7 +23,7 @@ export const site = {
     "Figma → Pixel-Perfect UI",
   ],
   summary:
-    "I build fast, accessible, pixel-perfect web products end to end — from Figma files and PSDs to production deployments. Six years across Laravel, React, Next.js, WordPress and WooCommerce, shipping eCommerce platforms, custom CMS builds and business sites that stay maintainable long after launch.",
+    "I build fast, accessible, pixel-perfect web products end to end — from Figma files and PSDs to production deployments. Five years across Laravel, React, Next.js, WordPress and WooCommerce, shipping eCommerce platforms, custom CMS builds and business sites that stay maintainable long after launch.",
   socials: {
     github: "https://github.com/prasanthpush",
     /* Add your LinkedIn URL here and the icon appears automatically. */
@@ -32,9 +32,9 @@ export const site = {
 } as const;
 
 export const stats = [
-  { value: 6, suffix: "+", label: "Years building for the web" },
+  { value: 5, suffix: "+", label: "Years building for the web" },
   { value: 30, suffix: "+", label: "Sites & apps shipped" },
-  { value: 3, suffix: "", label: "Product companies" },
+  { value: 2, suffix: "", label: "Product companies" },
   { value: 100, suffix: "%", label: "Responsive, cross-browser" },
 ] as const;
 
