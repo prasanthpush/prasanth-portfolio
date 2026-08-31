@@ -19,45 +19,6 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "masked-fitness",
-    title: "Masked Fitness",
-    subtitle: "Fitness management platform — web + mobile",
-    category: "Mobile",
-    year: "2025",
-    status: "In development",
-    description:
-      "A complete fitness management product built twice over: a React.js + TypeScript web app and a React Native + TypeScript mobile app sharing one Firebase backend. Handles authentication, member and workout data, realtime sync and media storage.",
-    highlights: [
-      "React.js + TypeScript web client with a shared design system",
-      "React Native + TypeScript mobile app for iOS and Android",
-      "Firebase Auth, Cloud Firestore, Realtime Database and Cloud Storage",
-      "Ongoing feature development, testing and release work",
-    ],
-    stack: ["React.js", "React Native", "TypeScript", "Firebase", "Firestore"],
-    featured: true,
-    accent: "violet",
-  },
-  {
-    slug: "personal-portfolio",
-    title: "Personal Portfolio",
-    subtitle: "This site — Next.js App Router, TypeScript, Tailwind",
-    category: "React & Next.js",
-    year: "2025",
-    status: "Live",
-    description:
-      "Designed and built from scratch with the Next.js App Router, TypeScript and Tailwind CSS v4. Motion-driven scroll reveals, a themed design-token system with true dark mode, generated OG images and a fully typed content layer — deployed on Vercel.",
-    highlights: [
-      "App Router + React Server Components, strict TypeScript throughout",
-      "Design tokens in CSS variables, class-based dark mode with zero flash",
-      "Scroll-linked animation with Motion, respecting prefers-reduced-motion",
-      "Dynamic OG/social images generated at the edge",
-    ],
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Motion", "Vercel"],
-    repo: "https://github.com/prasanthpush",
-    featured: true,
-    accent: "orange",
-  },
-  {
     slug: "ecommerce-multipurpose-shop",
     title: "Multipurpose Shop",
     subtitle: "Custom WooCommerce storefront",
@@ -75,6 +36,58 @@ export const projects: Project[] = [
     repo: "https://github.com/prasanthpush/Ecommerce-Wordpress",
     featured: true,
     accent: "teal",
+  },
+  {
+    slug: "thrifty-winnipeg",
+    title: "Thrifty Winnipeg",
+    subtitle: "WooCommerce store",
+    category: "WordPress & WooCommerce",
+    year: "2022",
+    status: "Live",
+    description:
+      "A complete WooCommerce store — themes and plugins customised to the business model, with products, checkout, customer registration, payment integration and order management, plus security, spam prevention and performance work.",
+    highlights: [
+      "Custom theme and plugin work across the storefront",
+      "Products, checkout, registration, payments and orders",
+      "Security hardening, spam prevention and speed optimisation",
+    ],
+    stack: ["WordPress", "WooCommerce", "PHP", "jQuery", "Bootstrap"],
+    live: "https://thriftywinnipeg.ca/",
+    featured: true,
+    accent: "teal",
+  },
+  {
+    slug: "thrifty-new",
+    title: "Thrifty — Rebuild",
+    subtitle: "WooCommerce rebuild",
+    category: "WordPress & WooCommerce",
+    year: "2022",
+    status: "Live",
+    description:
+      "Rebuild of the Thrifty storefront: responsive pages in HTML5, CSS3, JavaScript, jQuery and Bootstrap, customised themes and plugins, product management, payment gateway integration and ongoing optimisation.",
+    stack: ["WordPress", "WooCommerce", "jQuery", "Bootstrap", "PHP"],
+    live: "https://winnipage.ca/thrifty_new/",
+    featured: true,
+    accent: "teal",
+  },
+  {
+    slug: "masked-fitness",
+    title: "Masked Fitness",
+    subtitle: "Fitness management platform — web + mobile",
+    category: "Mobile",
+    year: "2025",
+    status: "In development",
+    description:
+      "A complete fitness management product built twice over: a React.js + TypeScript web app and a React Native + TypeScript mobile app sharing one Firebase backend. Handles authentication, member and workout data, realtime sync and media storage.",
+    highlights: [
+      "React.js + TypeScript web client with a shared design system",
+      "React Native + TypeScript mobile app for iOS and Android",
+      "Firebase Auth, Cloud Firestore, Realtime Database and Cloud Storage",
+      "Ongoing feature development, testing and release work",
+    ],
+    stack: ["React.js", "React Native", "TypeScript", "Firebase", "Firestore"],
+    featured: true,
+    accent: "violet",
   },
   {
     slug: "jackie-traverse",
@@ -134,25 +147,6 @@ export const projects: Project[] = [
     accent: "blue",
   },
   {
-    slug: "thrifty-winnipeg",
-    title: "Thrifty Winnipeg",
-    subtitle: "WooCommerce store",
-    category: "WordPress & WooCommerce",
-    year: "2022",
-    status: "Live",
-    description:
-      "A complete WooCommerce store — themes and plugins customised to the business model, with products, checkout, customer registration, payment integration and order management, plus security, spam prevention and performance work.",
-    highlights: [
-      "Custom theme and plugin work across the storefront",
-      "Products, checkout, registration, payments and orders",
-      "Security hardening, spam prevention and speed optimisation",
-    ],
-    stack: ["WordPress", "WooCommerce", "PHP", "jQuery", "Bootstrap"],
-    live: "https://thriftywinnipeg.ca/",
-    featured: true,
-    accent: "teal",
-  },
-  {
     slug: "vopen-market-ads",
     title: "Vopen Market",
     subtitle: "Laravel advertisement marketplace",
@@ -177,19 +171,6 @@ export const projects: Project[] = [
     stack: ["WordPress", "WooCommerce", "PHP", "JavaScript", "Bootstrap"],
     live: "https://vopenmarket.ca/",
     accent: "amber",
-  },
-  {
-    slug: "thrifty-new",
-    title: "Thrifty — Rebuild",
-    subtitle: "WooCommerce rebuild",
-    category: "WordPress & WooCommerce",
-    year: "2022",
-    status: "Live",
-    description:
-      "Rebuild of the Thrifty storefront: responsive pages in HTML5, CSS3, JavaScript, jQuery and Bootstrap, customised themes and plugins, product management, payment gateway integration and ongoing optimisation.",
-    stack: ["WordPress", "WooCommerce", "jQuery", "Bootstrap", "PHP"],
-    live: "https://winnipage.ca/thrifty_new/",
-    accent: "teal",
   },
   {
     slug: "a1-environmental",
@@ -245,14 +226,30 @@ export const projects: Project[] = [
   },
 ];
 
+export type WorkItem = {
+  name: string;
+  url: string;
+  /* Optional detail line — what the build actually involved. */
+  note?: string;
+};
+
 /* Smaller builds, fixes and maintenance work — listed compactly. */
-export const additionalWork = [
+export const additionalWork: WorkItem[] = [
   { name: "Dollar Websites", url: "https://dollarwebsites.ca/" },
   { name: "Eastside Ventilation", url: "https://eastsideventilation.ca/" },
   { name: "Mr. Boom Truck", url: "https://mrboomtruck.com/" },
   { name: "Dirty Rag Restorations", url: "https://dirtyragrestorations.ca/" },
   { name: "Spray-On Systems", url: "https://www.sprayonsystems.ca/" },
-  { name: "SF Illusions", url: "https://sfillusions.com/" },
+  {
+    name: "LA Illusions",
+    url: "https://laillusions.com/",
+    note: "WordPress — Divi theme and plugin customisation, PHP, responsive HTML5/CSS3 build from rough image drafts",
+  },
+  {
+    name: "SF Illusions",
+    url: "https://sfillusions.com/",
+    note: "WordPress — Divi theme and plugin customisation, PHP, responsive HTML5/CSS3 build from rough image drafts",
+  },
   { name: "Shawn Steel", url: "https://www.shawnsteel.com/" },
   { name: "Houston Stone Group", url: "https://houstonstonegroup.com/" },
   { name: "Simi Flooring", url: "https://www.simiflooring.com/" },
