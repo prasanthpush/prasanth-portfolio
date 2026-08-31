@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Project } from "@/data/projects";
 import { cn } from "@/lib/utils";
 
@@ -12,9 +13,9 @@ const accents: Record<Project["accent"], { glow: string; from: string; ring: str
 };
 
 /**
- * Generated cover art. These are client projects without shareable
- * screenshots, so each card gets a deterministic abstract composition
- * built from the project's accent, initials and primary stack.
+ * Project cover. Uses a real screenshot when the project has one; otherwise
+ * falls back to a deterministic abstract composition built from the project's
+ * accent, initials and primary stack — most client work has no shareable shot.
  */
 export function ProjectCover({
   project,
@@ -26,6 +27,31 @@ export function ProjectCover({
   large?: boolean;
 }) {
   const tone = accents[project.accent];
+
+  if (project.cover) {
+    return (
+      <div
+        className={cn(
+          "relative overflow-hidden rounded-xl border border-line bg-surface-2",
+          className,
+        )}
+      >
+        <Image
+          src={project.cover}
+          alt={`${project.title} — homepage screenshot`}
+          fill
+          priority={large}
+          sizes={
+            large
+              ? "(min-width: 768px) 44vw, 92vw"
+              : "(min-width: 1024px) 30vw, (min-width: 768px) 46vw, 92vw"
+          }
+          className="object-cover object-top"
+        />
+      </div>
+    );
+  }
+
   const initials = project.title
     .replace(/[^\w\s]/g, "")
     .split(/\s+/)

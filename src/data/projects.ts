@@ -13,6 +13,8 @@ export type Project = {
   repo?: string;
   featured?: boolean;
   status?: "In development" | "Live";
+  /* Real screenshot under /public — falls back to generated artwork when absent */
+  cover?: string;
   /* Drives the generated cover artwork — see ProjectCover */
   accent: "orange" | "amber" | "rose" | "violet" | "teal" | "blue";
 };
@@ -34,6 +36,7 @@ export const projects: Project[] = [
     ],
     stack: ["WordPress", "WooCommerce", "PHP", "Tailwind CSS", "JavaScript"],
     repo: "https://github.com/prasanthpush/Ecommerce-Wordpress",
+    cover: "/projects/multipurpose-shop.webp",
     featured: true,
     accent: "teal",
   },
@@ -54,6 +57,7 @@ export const projects: Project[] = [
     stack: ["WordPress", "WooCommerce", "PHP", "jQuery", "Bootstrap"],
     live: "https://thriftywinnipeg.ca/",
     featured: true,
+    cover: "/projects/thrifty-winnipeg.webp",
     accent: "teal",
   },
   {
@@ -67,6 +71,7 @@ export const projects: Project[] = [
       "Rebuild of the Thrifty storefront: responsive pages in HTML5, CSS3, JavaScript, jQuery and Bootstrap, customised themes and plugins, product management, payment gateway integration and ongoing optimisation.",
     stack: ["WordPress", "WooCommerce", "jQuery", "Bootstrap", "PHP"],
     live: "https://winnipage.ca/thrifty_new/",
+    cover: "/projects/thrifty-rebuild.webp",
     featured: true,
     accent: "teal",
   },
@@ -106,6 +111,7 @@ export const projects: Project[] = [
     stack: ["Laravel", "PHP", "MySQL", "JavaScript", "Bootstrap"],
     live: "https://winnipage.ca/jt/",
     featured: true,
+    cover: "/projects/jackie-traverse.webp",
     accent: "rose",
   },
   {
@@ -125,6 +131,7 @@ export const projects: Project[] = [
     stack: ["Laravel", "PHP", "MySQL", "JavaScript", "Bootstrap"],
     live: "https://brewersdirect.com/",
     featured: true,
+    cover: "/projects/brewers-direct.webp",
     accent: "amber",
   },
   {
@@ -144,6 +151,7 @@ export const projects: Project[] = [
     stack: ["React.js", "PHP", "JavaScript", "HTML5", "CSS3", "Bootstrap"],
     live: "https://springfieldwoodworking.com/",
     featured: true,
+    cover: "/projects/springfield-woodworking.webp",
     accent: "blue",
   },
   {
@@ -183,6 +191,7 @@ export const projects: Project[] = [
       "Designed and built the site from rough image references into a fully responsive PHP/Bootstrap front end, tuned for mobile and cross-browser consistency.",
     stack: ["PHP", "HTML5", "CSS3", "jQuery", "Bootstrap"],
     live: "https://a1environmental.ca/",
+    cover: "/projects/a1-environmental.webp",
     accent: "blue",
   },
   {
@@ -196,6 +205,7 @@ export const projects: Project[] = [
       "Responsive pages built from design references, with front-end functionality, enhancements and ongoing maintenance and optimisation.",
     stack: ["PHP", "HTML5", "CSS3", "jQuery", "Bootstrap"],
     live: "https://commercialhvacwinnipeg.ca/",
+    cover: "/projects/commercial-hvac-winnipeg.webp",
     accent: "orange",
   },
   {
@@ -209,6 +219,7 @@ export const projects: Project[] = [
       "Responsive business site built from design references into production-ready layouts, with front-end functionality and maintenance.",
     stack: ["PHP", "HTML5", "CSS3", "JavaScript", "Bootstrap"],
     live: "https://southernshade.ca/",
+    cover: "/projects/southern-shade.webp",
     accent: "amber",
   },
   {
@@ -222,6 +233,7 @@ export const projects: Project[] = [
       "Designed and developed responsive website pages, implemented the front-end functionality and optimised the site for speed and compatibility.",
     stack: ["PHP", "HTML5", "CSS3", "jQuery", "Bootstrap"],
     live: "https://tri-mwindows.ca/",
+    cover: "/projects/tri-m-windows.webp",
     accent: "violet",
   },
 ];
