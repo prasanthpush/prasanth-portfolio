@@ -14,7 +14,9 @@ export const metadata: Metadata = {
 };
 
 export default function ProjectsPage() {
-  const liveCount = projects.filter((p) => p.status === "Live").length + additionalWork.length;
+  const liveCount =
+    projects.filter((p) => p.status === "Live").length +
+    additionalWork.filter((w) => w.url).length;
 
   return (
     <>
@@ -34,21 +36,16 @@ export default function ProjectsPage() {
           eyebrow="Also shipped"
           title="Smaller builds, fixes and"
           accent="ongoing maintenance"
-          description="Sites I developed, rebuilt or keep running — mostly WordPress, with Divi theme and plugin customisation, PHP fixes, compressed images for faster loads and on-page SEO passes. The unglamorous work that keeps businesses online."
+          description="Sites I developed, rebuilt or keep running — mostly WordPress, with theme and plugin customisation, PHP fixes, compressed images for faster loads and on-page SEO passes. The unglamorous work that keeps businesses online."
         />
         <StaggerGroup className="mt-10 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
-          {additionalWork.map((item) => (
-            <StaggerItem key={item.url} className="bg-surface">
-              <a
-                href={item.url}
-                target="_blank"
-                rel="noreferrer noopener"
-                className="group flex items-center justify-between gap-3 px-5 py-4 transition-colors hover:bg-surface-2"
-              >
+          {additionalWork.map((item) => {
+            const body = (
+              <>
                 <span>
                   <span className="block text-sm font-medium">{item.name}</span>
                   <span className="mt-0.5 block font-mono text-[0.68rem] text-muted">
-                    {prettyUrl(item.url)}
+                    {item.url ? prettyUrl(item.url) : "No longer online"}
                   </span>
                   {item.note ? (
                     <span className="mt-2 block text-xs leading-relaxed text-muted">
@@ -56,10 +53,28 @@ export default function ProjectsPage() {
                     </span>
                   ) : null}
                 </span>
-                <ArrowUpRight className="size-4 shrink-0 text-muted transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent-text" />
-              </a>
-            </StaggerItem>
-          ))}
+                {item.url ? (
+                  <ArrowUpRight className="size-4 shrink-0 text-muted transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent-text" />
+                ) : null}
+              </>
+            );
+            return (
+              <StaggerItem key={item.name} className="bg-surface">
+                {item.url ? (
+                  <a
+                    href={item.url}
+                    target="_blank"
+                    rel="noreferrer noopener"
+                    className="group flex items-center justify-between gap-3 px-5 py-4 transition-colors hover:bg-surface-2"
+                  >
+                    {body}
+                  </a>
+                ) : (
+                  <div className="flex items-center justify-between gap-3 px-5 py-4">{body}</div>
+                )}
+              </StaggerItem>
+            );
+          })}
         </StaggerGroup>
 
         <Reveal className="mt-8">

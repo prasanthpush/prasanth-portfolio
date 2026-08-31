@@ -95,6 +95,44 @@ export const projects: Project[] = [
     accent: "violet",
   },
   {
+    slug: "sf-illusions",
+    title: "SF Illusions",
+    subtitle: "Museum of 3D Illusions, San Francisco",
+    category: "WordPress & WooCommerce",
+    year: "2020",
+    description:
+      "Marketing site for the Museum of 3D Illusions in San Francisco, built from rough image drafts into a fully responsive WordPress build — Elementor layouts customised well past the stock templates, with hand-written HTML5 and CSS3 across the hero, navigation and ticketing sections.",
+    highlights: [
+      "Responsive pages designed from nothing but rough image drafts",
+      "Elementor and plugin customisation on a WordPress base",
+      "Hand-written HTML5/CSS3 on top of the theme",
+      "Image compression, load-speed passes and on-page SEO updates",
+    ],
+    stack: ["WordPress", "Elementor", "PHP", "HTML5", "CSS3"],
+    cover: "/projects/sf-illusions.webp",
+    featured: true,
+    accent: "violet",
+  },
+  {
+    slug: "miami-illusions",
+    title: "Miami Illusions",
+    subtitle: "Museum of Illusions, Miami",
+    category: "WordPress & WooCommerce",
+    year: "2020",
+    description:
+      "The Miami edition of the 3D art museum site, built the same way — rough image drafts turned into responsive WordPress and Elementor layouts, with custom HTML5/CSS3 for the hero, seasonal promo banners and the ticket and gift-card calls to action.",
+    highlights: [
+      "Responsive pages designed from nothing but rough image drafts",
+      "Elementor and plugin customisation on a WordPress base",
+      "Seasonal promo banners and ticketing/gift-card sections",
+      "Image compression, load-speed passes and on-page SEO updates",
+    ],
+    stack: ["WordPress", "Elementor", "PHP", "HTML5", "CSS3"],
+    cover: "/projects/miami-illusions.webp",
+    featured: true,
+    accent: "rose",
+  },
+  {
     slug: "jackie-traverse",
     title: "Jackie Traverse Store",
     subtitle: "Laravel eCommerce, built from the ground up",
@@ -165,6 +203,7 @@ export const projects: Project[] = [
       "Laravel marketplace platform with listing management, user authentication, admin management and the backend/database layer behind it — deployed, optimised and maintained.",
     stack: ["Laravel", "PHP", "MySQL", "JavaScript"],
     live: "https://advertisement.vopenmarket.com/",
+    cover: "/projects/vopen-market-ads.webp",
     accent: "rose",
   },
   {
@@ -240,7 +279,8 @@ export const projects: Project[] = [
 
 export type WorkItem = {
   name: string;
-  url: string;
+  /* Omitted once a site is no longer online — the row then renders unlinked. */
+  url?: string;
   /* Optional detail line — what the build actually involved. */
   note?: string;
 };
@@ -254,13 +294,7 @@ export const additionalWork: WorkItem[] = [
   { name: "Spray-On Systems", url: "https://www.sprayonsystems.ca/" },
   {
     name: "LA Illusions",
-    url: "https://laillusions.com/",
-    note: "WordPress — Divi theme and plugin customisation, PHP, responsive HTML5/CSS3 build from rough image drafts",
-  },
-  {
-    name: "SF Illusions",
-    url: "https://sfillusions.com/",
-    note: "WordPress — Divi theme and plugin customisation, PHP, responsive HTML5/CSS3 build from rough image drafts",
+    note: "WordPress — Elementor and plugin customisation, PHP, responsive HTML5/CSS3 build from rough image drafts",
   },
   { name: "Shawn Steel", url: "https://www.shawnsteel.com/" },
   { name: "Houston Stone Group", url: "https://houstonstonegroup.com/" },
